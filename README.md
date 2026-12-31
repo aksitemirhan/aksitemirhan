@@ -5,7 +5,7 @@ Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği 1. sınıf öğrencisiyim.
 #### 🛠️ Kullandığım ve Öğrendiğim Teknolojiler
 - **Programlama & Algoritma:** Python, Algoritma Tasarımı
 - **Web Geliştirme:** HTML5, CSS3, JavaScript
-- **Oyun & Araçlar:** Ren'Py, Git & GitHub
+- **Oyun & Araçlar:** Ren'Py, Git & GitHub,Unreal Engine 5.8,Godot 4.8
 
 #### 📌 Bu Dönemki Hedeflerim
 - Temel algoritma ve programlama pratiğimi güçlendirmek
@@ -22,7 +22,7 @@ I'm a freshman Computer Engineering student at Bursa Uludağ University. I build
 #### 🛠️ Tech Stack & Tools
 - **Programming & Algorithms:** Python, Algorithm Design
 - **Web Development:** HTML5, CSS3, JavaScript
-- **Game Dev & Tools:** Ren'Py, Git & GitHub
+- **Game Dev & Tools:** Ren'Py, Git & GitHub,Unreal Engine 5.8,Godot 4.8
 
 #### 📌 Goals for This Semester
 - Strengthening my core algorithm and programming skills
